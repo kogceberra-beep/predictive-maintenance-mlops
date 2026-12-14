@@ -10,3 +10,5 @@ __pycache__/
 mlflow.db
 mlartifacts/
 mlruns/
+
+yedek/
